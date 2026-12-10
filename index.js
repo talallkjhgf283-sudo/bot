@@ -1,6 +1,4 @@
-'use strict';
 
-// ─── Load .env ───────────────────────────────────────────────────────────────
 const _fs0  = require('fs');
 const _path0 = require('path');
 const _envPath = _path0.resolve(__dirname, '.env');
